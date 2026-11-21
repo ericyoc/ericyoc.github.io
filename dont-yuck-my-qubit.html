@@ -10,7 +10,7 @@
   <meta property="og:description" content="Meet Little Bloch, a sparkly, spinning little qubit. Eight adventures - curiosity, superposition, entanglement, learning from examples, making something new, prediction, encryption, and hashing - are all available now. By Eric Yocam."/>
   <meta property="og:url"         content="https://ericyocam.com/dont-yuck-my-qubit.html"/>
   <meta property="og:image"       content="childrens_book1_cover.jpg"/>
-  <meta name="description"        content="The Convergence Chronicles for Kids by Eric Yocam - colorful rhyming picture books for ages 3-7 starring Little Bloch. Don't Yuck My Qubit, I Found It for You!, We're Connected!, I See a Pattern!, Look What I Made!, Look at the Sky!, Keep It Secret!, and Does It Match? are all available now."/>
+  <meta name="description"        content="The Convergence Chronicles for Kids by Eric Yocam - colorful rhyming picture books for ages 3-7 starring Little Bloch. Don't Yuck My Qubit, I Found It for You!, We're Connected!, I See a Pattern!, Look What I Made!, Look at the Sky!, Keep It Secret!, and Does It Match? are all available now, plus the hardcover collections Little Bloch's Sparkling Adventures and Little Bloch and Node's Glowing Adventures."/>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet"/>
   <link rel="icon" type="image/png" href="favicon.png"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
@@ -445,6 +445,35 @@
       box-shadow: 0 6px 20px rgba(10,26,58,.2);
     }
     .book-block .book-body { flex: 1 1 340px; min-width: 260px; }
+    /* ── HARDCOVER COLLECTIONS ── */
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.6rem;
+      margin-top: .4rem;
+    }
+    .collection-item {
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 1.2rem;
+      text-align: center;
+      transition: border-color .2s, transform .15s;
+    }
+    .collection-item:hover { border-color: var(--gold); transform: translateY(-1px); }
+    .collection-item img {
+      display: block;
+      width: 100%;
+      max-width: 220px;
+      height: auto;
+      aspect-ratio: 380 / 485;
+      object-fit: cover;
+      margin: 0 auto 1rem;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(10,26,58,.25);
+    }
+    .collection-item .series-name { font-size: 1.02rem; margin-bottom: .3rem; }
+    .collection-item .series-detail { margin-bottom: 1rem; }
+    .collection-item .notify-btn { margin-right: 0; }
     /* ── SERIES CARD ── */
     .series-card {
       border: 1.5px solid var(--border);
@@ -577,7 +606,7 @@
   <div class="coming-soon-banner">
     <i class="fa-solid fa-circle-check"></i>
     <div class="banner-text">
-      <strong>All Eight Books Available Now</strong> &mdash; The Convergence Chronicles for Kids series, on Amazon.
+      <strong>All Eight Books Available Now</strong> &mdash; The Convergence Chronicles for Kids series, on Amazon. <strong>New:</strong> <a href="#collections" style="color:var(--gold-light);">hardcover collections</a> of Books 1&ndash;3 and 4&ndash;6.
     </div>
   </div>
 
@@ -643,11 +672,45 @@
       <a href="#book1" class="buy-btn-secondary" style="font-size:1rem;padding:.8rem 1.6rem;">
         <i class="fa-solid fa-book-open"></i> Start with Book 1
       </a>
+      <a href="#collections" class="buy-btn-secondary" style="font-size:1rem;padding:.8rem 1.6rem;">
+        <i class="fa-solid fa-book"></i> Hardcover Collections
+      </a>
       <a href="/character_rotation_viewer_simple_kids/character-viewer.html" class="characters-badge" style="font-size:1rem;padding:.8rem 1.6rem;margin:0;">
         <i class="fa-solid fa-wand-magic-sparkles"></i> Meet the Characters
         <i class="fa-solid fa-arrow-right badge-arrow"></i>
       </a>
     </p>
+  </div>
+
+  <!-- HARDCOVER COLLECTIONS -->
+  <div class="card" id="collections">
+    <h2 class="card-title">Hardcover Collections</h2>
+    <p>Three stories in one keepsake hardcover &mdash; complete and in order, with every original illustration, plus a new introduction and conclusion with new illustrations, a &ldquo;For Grown-Ups&rdquo; note after each story, and &ldquo;Let&rsquo;s Talk About It&rdquo; questions.</p>
+    <div class="collection-grid">
+      <div class="collection-item">
+        <a href="https://www.amazon.com/Little-Blochs-Sparkling-Adventures-Connected/dp/B0HS27F59P" target="_blank" rel="noopener">
+          <img src="collection_books1-3_cover.jpg" alt="Little Bloch's Sparkling Adventures: Books 1-3 Collection - hardcover cover showing Little Bloch on a rainbow puzzle-piece path" loading="lazy">
+        </a>
+        <div class="series-label">Books 1&ndash;3 &middot; Hardcover</div>
+        <div class="series-name">Little Bloch&rsquo;s Sparkling Adventures</div>
+        <div class="series-detail">Don&rsquo;t Yuck My Qubit, I Found It for You!, and We&rsquo;re Connected! &mdash; curiosity, superposition, and entanglement.</div>
+        <a href="https://www.amazon.com/Little-Blochs-Sparkling-Adventures-Connected/dp/B0HS27F59P" target="_blank" rel="noopener" class="notify-btn">
+          <i class="fa-brands fa-amazon"></i> Get the Hardcover
+        </a>
+      </div>
+      <div class="collection-item">
+        <!-- TODO: replace the Amazon link below with the full product URL (the ASIN after /dp/ is incomplete) -->
+        <a href="https://www.amazon.com/Little-Bloch-Nodes-Glowing-Adventures/dp/B0H" target="_blank" rel="noopener">
+          <img src="collection_books4-6_cover.jpg" alt="Little Bloch and Node's Glowing Adventures: Books 4-6 Collection - hardcover cover showing Little Bloch and Node on a rainbow path" loading="lazy">
+        </a>
+        <div class="series-label">Books 4&ndash;6 &middot; Hardcover</div>
+        <div class="series-name">Little Bloch and Node&rsquo;s Glowing Adventures</div>
+        <div class="series-detail">I See a Pattern!, Look What I Made!, and Look at the Sky! &mdash; learning from examples, making something new, and making a prediction.</div>
+        <a href="https://www.amazon.com/Little-Bloch-Nodes-Glowing-Adventures/dp/B0H" target="_blank" rel="noopener" class="notify-btn">
+          <i class="fa-brands fa-amazon"></i> Get the Hardcover
+        </a>
+      </div>
+    </div>
   </div>
 
   <!-- BOOK 1 -->
@@ -1077,7 +1140,7 @@
     <p style="font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--navy);font-weight:600;margin-bottom:.5rem;">
       &ldquo;Don't yuck my qubit!&rdquo;
     </p>
-    <p style="color:var(--muted);margin-bottom:1.4rem;">All eight of Little Bloch's adventures are out now.</p>
+    <p style="color:var(--muted);margin-bottom:1.4rem;">All eight of Little Bloch's adventures are out now &mdash; plus two hardcover collections.</p>
     <a href="https://www.amazon.com/dp/B0HH7PZQ5J" target="_blank" rel="noopener" class="notify-btn" style="font-size:1rem;padding:.85rem 2rem;">
       <i class="fa-brands fa-amazon"></i> Browse the Series
     </a>
